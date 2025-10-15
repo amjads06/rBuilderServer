@@ -1,0 +1,67 @@
+{
+  "all-resumes": [
+    {
+      "id": "4e2c",
+      "professionalData": {
+        "name": "Amjad",
+        "jobTitle": "Tester",
+        "location": "kanjiramattom",
+        "email": "amjadshaji06@gmail.com",
+        "phone": "8304030540",
+        "github": "amja06",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "B.tech",
+        "college": "TocH",
+        "university": "APJ",
+        "year": "2025"
+      },
+      "experience": {
+        "jobRole": "INTERNSHIP",
+        "company": "LUMINAR",
+        "jobLocation": "kakkanad",
+        "duration": "6-Months"
+      },
+      "skill": [
+        "React",
+        "CSS",
+        "HTML",
+        "Node.js"
+      ],
+      "summary": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentia"
+    },
+    {
+      "id": "adb1",
+      "professionalData": {
+        "name": "Amjad",
+        "jobTitle": "Tester",
+        "location": "kjm",
+        "email": "amjadshaji06",
+        "phone": "830403044",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "MERN",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skill": [
+        "CSS",
+        "HTML",
+        "Python"
+      ],
+      "summary": ""
+    }
+  ]
+}
